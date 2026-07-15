@@ -1,0 +1,6 @@
+{
+  "name": "ChefSuite ERP",
+  "description": "Comprehensive Restaurant ERP and Management System with POS, Recipe calculations, Automatic stock depletion, Supplier Hub, and AI Advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
